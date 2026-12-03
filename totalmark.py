@@ -1,0 +1,9 @@
+s1=int(input("Maths"))
+s2=int(input("English"))
+s3=int(input("Science"))
+s4=int(input("Social"))
+s5=int(input("Tamil"))
+Total=s1+s2+s3+s4+s5
+avg=Total/5
+print("Total:",Total)
+print("Avg:",avg)
