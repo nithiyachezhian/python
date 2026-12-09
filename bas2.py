@@ -1,0 +1,13 @@
+(Type())
+a=100
+b=10.5
+c=3+4j
+d="python"
+e=True
+f=None
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(e))
+print(type(f))
